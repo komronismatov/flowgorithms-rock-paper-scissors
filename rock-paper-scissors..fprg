@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="rock-paper-scissor"/>
+        <attribute name="authors" value="TUF GAMING"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 08:10:56 "/>
+        <attribute name="created" value="VFVGIEdBTUlORztERVNLVE9QLUlITkxVVE47MjAyNi0xMi0wOTsiMDc6NTM6MzUgIjszMDM1"/>
+        <attribute name="edited" value="VFVGIEdBTUlORztERVNLVE9QLUlITkxVVE47MjAyNi0xMi0wOTsiMDg6MTA6NTYgIjs0OzMxNDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <output expression="&quot;&#1061;&#1086;&#1076; &#1048;&#1075;&#1088;&#1086;&#1082;&#1072; 1 (1-&#1082;&#1072;&#1084;&#1077;&#1085;&#1100;, 2-&#1085;&#1086;&#1078;&#1085;&#1080;&#1094;&#1099;, 3-&#1073;&#1091;&#1084;&#1072;&#1075;&#1072;)&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;&#1061;&#1086;&#1076; &#1048;&#1075;&#1088;&#1086;&#1082;&#1072; 2 (1-&#1082;&#1072;&#1084;&#1077;&#1085;&#1100;, 2-&#1085;&#1086;&#1078;&#1085;&#1080;&#1094;&#1099;, 3-&#1073;&#1091;&#1084;&#1072;&#1075;&#1072;)&quot;" newline="True"/>
+            <input variable="b"/>
+            <if expression="a == b">
+                <then>
+                    <output expression="&quot;&#1056;&#1072;&#1091;&#1085;&#1076; 1: &#1085;&#1080;&#1095;&#1100;&#1103;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;&#1056;&#1072;&#1091;&#1085;&#1076; 1: &#1087;&#1086;&#1073;&#1077;&#1078;&#1076;&#1072;&#1077;&#1090; &#1048;&#1075;&#1088;&#1086;&#1082; 2&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
