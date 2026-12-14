@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="rock-paper-scissor"/>
+        <attribute name="authors" value="TUF GAMING"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 10:34:32 "/>
+        <attribute name="created" value="VFVGIEdBTUlORztERVNLVE9QLUlITkxVVE47MjAyNi0xMi0wOTsiMDc6NTM6MzUgIjszMDM1"/>
+        <attribute name="edited" value="VFVGIEdBTUlORztERVNLVE9QLUlITkxVVE47MjAyNi0xMi0wOTsiMDg6MTA6NTYgIjs0OzMxNDM="/>
+        <attribute name="edited" value="SXNtYXRvdi1LYW1yb25iZWs7UEMtMDU7MjAyNi0xMi0xNDsiMTA6MzQ6MzIgIjs0OzMyOTY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;&#1061;&#1086;&#1076; &#1048;&#1075;&#1088;&#1086;&#1082;&#1072; 1 (1-&#1082;&#1072;&#1084;&#1077;&#1085;&#1100;, 2-&#1085;&#1086;&#1078;&#1085;&#1080;&#1094;&#1099;, 3-&#1073;&#1091;&#1084;&#1072;&#1075;&#1072;)&quot;" newline="True"/>
+            <declare name="move1" type="Integer" array="False" size=""/>
+            <input variable="move1"/>
+            <output expression="&quot;&#1061;&#1086;&#1076; &#1048;&#1075;&#1088;&#1086;&#1082;&#1072; 2 (1-&#1082;&#1072;&#1084;&#1077;&#1085;&#1100;, 2-&#1085;&#1086;&#1078;&#1085;&#1080;&#1094;&#1099;, 3-&#1073;&#1091;&#1084;&#1072;&#1075;&#1072;)&quot;" newline="True"/>
+            <declare name="move2" type="Integer" array="False" size=""/>
+            <input variable="move2"/>
+            <if expression="move1 == move2">
+                <then>
+                    <output expression="&quot;&#1056;&#1072;&#1081;&#1085;&#1076; 1 : &#1085;&#1080;&#1095;&#1100;&#1103;!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="(move1 == 1 and move2 == 2) or (move1 == 2 and move2 == 3) or (move1 == 3 and move2 == 1)">
+                        <then>
+                            <output expression="&quot;&#1056;&#1072;&#1091;&#1085;&#1076; 1 &#1087;&#1086;&#1073;&#1077;&#1078;&#1076;&#1072;&#1077;&#1090; &#1080;&#1075;&#1088;&#1086;&#1082; 1 &quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;&#1056;&#1072;&#1091;&#1085;&#1076; 1 &#1087;&#1086;&#1073;&#1077;&#1078;&#1076;&#1072;&#1077;&#1090; &#1080;&#1075;&#1088;&#1086;&#1082; 2 &quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
