@@ -4,9 +4,9 @@
         <attribute name="name" value="rock-paper-scissors"/>
         <attribute name="authors" value="TUF GAMING"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-17 07:55:29 "/>
+        <attribute name="saved" value="2026-12-17 08:02:59 "/>
         <attribute name="created" value="VFVGIEdBTUlORztERVNLVE9QLUlITkxVVE47MjAyNi0xMi0xNzsiMDc6MTA6MzkgIjszMDMx"/>
-        <attribute name="edited" value="VFVGIEdBTUlORztERVNLVE9QLUlITkxVVE47MjAyNi0xMi0xNzsiMDc6NTU6MjkgIjsyOzMxNDg="/>
+        <attribute name="edited" value="VFVGIEdBTUlORztERVNLVE9QLUlITkxVVE47MjAyNi0xMi0xNzsiMDg6MDI6NTkgIjszOzMxNDU="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
